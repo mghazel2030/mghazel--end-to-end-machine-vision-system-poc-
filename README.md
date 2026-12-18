@@ -2,7 +2,7 @@
 
 **Repository:** `mghazel--end-to-end-machine-vision-system-poc`  
 **Author:** mghazel  
-**Submitted to:** Ascension Automation Solutions Ltd.  
+**Scope:** Proof-of-Concept (PoC).  
 **Version:** 2026-09-26
 
 > **Qualification boundary:** This repository is a standalone, executable industrial machine-vision proof of concept. It demonstrates quantitative hardware engineering, reproducible synthetic acquisition, conventional CV, PyTorch segmentation, decision calibration, held-out synthetic evaluation, PLC/reject simulation, traceability, and production-readiness planning. Synthetic-domain performance is **not** factory acceptance; representative real data and physical commissioning remain mandatory.
