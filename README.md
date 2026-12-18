@@ -1,4 +1,4 @@
-# End-to-End Machine-Vision System PoC
+# Proof-of-Concept: End-to-End Machine Vision Manufacturing Inspection System
 
 **Repository:** `mghazel--end-to-end-machine-vision-system-poc`  
 **Author:** mghazel  
